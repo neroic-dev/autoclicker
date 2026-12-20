@@ -1,6 +1,24 @@
 # Autoclicker
 
-Ein einfacher Autoclicker für Windows und Linux. Er wiederholt eine beliebige Maus- oder Tastaturtaste in einem festen Intervall.
+**Der Autoclicker, den du immer gesucht hast.** Super einfach, kostenlos und sofort mit allen Funktionen nutzbar.
+
+**Kein Kauf. Kein Lizenzschlüssel. Kein Konto. Keine Testphase. Keine Werbung.**
+
+Und so einfach geht's:
+
+1. Taste auswählen
+2. Intervall einstellen
+3. **F6** drücken, fertig. Noch einmal **F6** stoppt.
+
+## Warum dieser Autoclicker?
+
+- **Super einfach:** Alle Einstellungen passen in ein kleines Fenster, ohne Menüs und ohne Einarbeitung.
+- **Von Anfang an vollständig:** Es gibt keine Bezahlversion und keine gesperrten Funktionen.
+- **Maus und Tastatur:** Er wiederholt nicht nur Mausklicks, sondern auch Tastaturtasten.
+- **Gut für Spiele:** Die Haltedauer ist einstellbar, damit kurze Tastendrücke nicht verloren gehen.
+- **Unter Windows ohne Installation:** Eine einzige kleine Datei, herunterladen und starten.
+- **Offener Quellcode:** Du kannst selbst nachsehen, was das Programm macht. Es stellt keine Internetverbindung her.
+- **Windows und Linux:** Dieselben Einstellungen auf beiden Systemen, die Linux-Version ist für X11 und Wayland ausgelegt (noch ungetestet).
 
 | Bereit | Countdown nach Klick auf „Start“ | Läuft |
 |---|---|---|
