@@ -41,7 +41,7 @@ Mit der Start/Stop-Taste geht es sofort los. Nach einem Klick auf den Start-Butt
 
 ## Windows
 
-[`Autoclicker.exe`](Autoclicker.exe) herunterladen und starten. Eine Installation ist nicht nötig.
+**[Autoclicker.exe herunterladen](https://github.com/neroic-dev/autoclicker/releases/latest/download/Autoclicker.exe)** und starten. Eine Installation ist nicht nötig.
 
 Die Datei ist nicht signiert, deshalb kann Windows beim ersten Start warnen. Du kannst sie auch selbst aus dem Quellcode in [`Autoclicker.ps1`](Autoclicker.ps1) bauen:
 
@@ -78,3 +78,7 @@ bash einrichten.sh --entfernen
 ## Hinweis zu Online-Spielen
 
 Manche Spiele verbieten Autoclicker. Prüfe vorher die Regeln des jeweiligen Spiels.
+
+## Lizenz
+
+[MIT](LICENSE): Du darfst den Autoclicker frei nutzen, verändern und weitergeben.
