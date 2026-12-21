@@ -18,13 +18,10 @@ Und so einfach geht's:
 - **Gut für Spiele:** Die Haltedauer ist einstellbar, damit kurze Tastendrücke nicht verloren gehen.
 - **Unter Windows ohne Installation:** Eine einzige kleine Datei, herunterladen und starten.
 - **Offener Quellcode:** Du kannst selbst nachsehen, was das Programm macht. Es stellt keine Internetverbindung her.
-- **Windows und Linux:** Dieselben Einstellungen auf beiden Systemen, die Linux-Version ist für X11 und Wayland ausgelegt (noch ungetestet).
 
 | Bereit | Countdown nach Klick auf „Start“ | Läuft |
 |---|---|---|
 | ![Autoclicker bereit zum Start](screenshots/windows-start.png) | ![Countdown vor dem Start](screenshots/windows-countdown.png) | ![Autoclicker läuft](screenshots/windows-laeuft.png) |
-
-*Screenshots der Windows-Version. Die Linux-Version hat dieselben Einstellungen.*
 
 ## Einstellungen
 
@@ -50,30 +47,6 @@ powershell -ExecutionPolicy Bypass -File .\Autoclicker.ps1
 ```
 
 Läuft das Zielprogramm als Administrator, muss auch der Autoclicker als Administrator gestartet werden.
-
-## Linux
-
-> **Hinweis:** Die Linux-Version wurde noch nicht auf einem echten System getestet. Rückmeldungen sind willkommen.
-
-Sie ist für X11 und Wayland ausgelegt und benötigt Python 3 mit tkinter sowie systemd. Im Ordner [`linux`](linux) einmalig einrichten:
-
-```bash
-bash einrichten.sh
-```
-
-Das Skript installiert fehlende Pakete (apt, dnf, pacman oder zypper), richtet die Zugriffsrechte ein und führt einen Selbsttest aus. Danach ohne sudo starten:
-
-```bash
-python3 autoclicker.py
-```
-
-**Sicherheit:** Die Einrichtung erlaubt dem angemeldeten Benutzer, Eingabegeräte direkt zu lesen und virtuelle Eingaben zu senden. Das gilt für alle Programme dieses Benutzers, sie könnten also auch Tastatureingaben mitlesen. Der Autoclicker wertet nur die gewählte Start/Stop-Taste aus und speichert nichts.
-
-Rechte wieder entfernen (danach neu starten):
-
-```bash
-bash einrichten.sh --entfernen
-```
 
 ## Hinweis zu Online-Spielen
 
